@@ -1,0 +1,6 @@
+{
+  "name": "NovaCut AI",
+  "description": "Professional native Android video editor with multi-track timeline, Media3 playback and export, effects, audio studio, local Room projects, and optional hybrid AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
